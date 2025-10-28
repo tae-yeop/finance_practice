@@ -1,0 +1,7 @@
+# https://github.com/AI4Finance-Foundation/FinRL-Tutorials/blob/master/3-Practical/FinRL_MultiCrypto_Trading.ipynb
+
+yfinance 
+stockstats
+tushare # 중국 stock crawling
+sqlalchemy==1.2.19
+TA-Lib

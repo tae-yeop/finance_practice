@@ -1,0 +1,1 @@
+python bounce_universe_backtest_multi_ds_fix4.py   --data_source yahoo   --tickers NVDA   --start 2024-01-01 --end 2024-12-31   --exit_mode hybrid   --cache_dir ./cache_yf   --yf_retries 8 --yf_pause 1.5 --yf_backoff 2.0
